@@ -11,3 +11,6 @@ Contribution: Tested user inputs, mobile flow, sharing, usability, and feedback 
 [jayant chhonkar]
 Role: Testing and Quality Review  
 Contribution: Tested user inputs, mobile flow, sharing, usability, and feedback improvements.
+[Vaibhav Patil]
+Role: Product Builder and Integration  
+Contribution: Built, integrated, deployed, and maintained the Jammie prototype
