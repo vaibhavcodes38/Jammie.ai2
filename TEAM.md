@@ -8,3 +8,6 @@ Contribution: Developed the tone, copy direction, share-card concept, and Jammie
 [Keshav Jangid]
 Role: Testing and Quality Review  
 Contribution: Tested user inputs, mobile flow, sharing, usability, and feedback improvements
+[jayant chhonkar]
+Role: Testing and Quality Review  
+Contribution: Tested user inputs, mobile flow, sharing, usability, and feedback improvements.
