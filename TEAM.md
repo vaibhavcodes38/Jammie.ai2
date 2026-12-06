@@ -5,3 +5,6 @@ Contribution: Helped shape the user journey from business input to Five Spills a
 [pravediarya rahangdale]
 Role: Brand and Content  
 Contribution: Developed the tone, copy direction, share-card concept, and Jammie brand experience.
+[Keshav Jangid]
+Role: Testing and Quality Review  
+Contribution: Tested user inputs, mobile flow, sharing, usability, and feedback improvements
